@@ -1,0 +1,11 @@
+git rebase main
+=> update những thay đổi của nhánh main vào nhánh đứng hiện tại 
+git merge feature/A
+=> gộp nhánh feature/A vào nhánh main or nhánh feature nào đó khác
+- Fast-forward
+=> xảy ra khi merge nhánh feature nào đó vào nhánh main mà nhánh main ko có thay đổi kể từ lúc nhánh feature được checkout ra
+fast-forward sẽ ko tạo ra commit merge
+- Three way merge 
+=> xảy ra khi nhánh main có thay đổi kể từ lúc nhánh feature được checkout ra, three way merge sẽ tạo ra commit merge.
+Trong trường hợp này thường phải rebase trước để update nhánh feature rồi mới merge vào được.
+
