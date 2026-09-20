@@ -3,6 +3,8 @@
 - lấy giá trị của các thuộc tính, trong object 
 - giúp code ngắn gọn hơn
 
+
+
 # Fixture
 ## Playwright sử dụng concept fixture
 - page

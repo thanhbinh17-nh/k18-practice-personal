@@ -5,4 +5,4 @@ const arr = ["Thao", "Phuong", "Hien", "Hieu", "Uyen", , 8, true]
 console.log("Do dai mang la", arr.length);
 console.log("Ten toi la", arr[4])
 
- 
+///comment này để check câu lệnh stash
