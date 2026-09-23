@@ -1,0 +1,14 @@
+a. git clone <url> 
+Lấy toàn bộ code từ 1 repository online về local.
+
+b. git branch <branch name>
+Tạo một nhánh mới 
+
+c. git checkout <branch name>
+Lệnh để chuyển từ nhánh hiện tại sang nhánh khác theo yêu cầu
+
+d. git checkout -b <branch name>
+Lệnh này vừa tạo nhánh mới và đồng thời chuyển sang nhánh vừa tạo 
+
+e. git pull origin master
+Lệnh để update code mới nhất từ branch master trên repo online về branch hiện tại của bạn. 
