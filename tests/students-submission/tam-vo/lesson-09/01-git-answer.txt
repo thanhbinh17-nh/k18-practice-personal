@@ -1,0 +1,13 @@
+a. Squash các commit của tất cả các pull request tại practice repository. Đảm bảo mỗi PR chỉ gồm 1 commit duy nhất.
+- Lesson-07: https://github.com/better-bytes-academy/k18-practice/pull/778/commits
+- Lesson-08: https://github.com/better-bytes-academy/k18-practice/pull/840/commits
+b. Giải thích các câu lệnh git rebase main, git merge feature/A
+
+- git rebase main: Dùng để đưa các commit của branch hiện tại lên trên phiên bản mới nhất của main, bằng cách viết lại lịch sử commit.
+                   Giúp đảm bảo feature branch được cập nhật với code mới nhất của main, từ đó Git có thể phát hiện và giúp mình xử lý conflict trước khi merge.
+- git merge feature/A: Dùng để kết hợp lịch sử nhánh feature/A sang nhánh hiện tại.
+
+b. Giải thích các merge strategy: fast-forward, three way merge. Khi nào thì các strategy này xảy ra.
+
+- fast-forward: Khi merge không tạo ra commit merge, xảy ra khi không có thay đổi nào trên nhánh chính kể từ lúc tạo nhanh feature.
+- three way merge: Khi merge có tạo ra commit merge, xảy ra khi bạn muốn merge feature brand vào brand chính, mà lịch sử của 2 brand này có sự khác biệt.
