@@ -1,0 +1,13 @@
+a.
+1. git rebase main
+-> update các thay đổi mới từ nhánh main vào nhánh hiện tại (thực hiện trước khi merge nhánh hiện tại vào main, để tránh tạo ra commit merge)
+
+2. git merge feature/A
+--> merge các thay đổi từ nhánh A vào nhánh hiện tại
+
+b. Giải thích các merge strategy
+1. fast-forward: 
+--> khi merge thay đổi từ 1 nhánh vào nhánh hiện tại mà không tạo ra bất cứ 1 commit merge nào (lịch sử nhánh đích không có gì thay đổi kể từ khi tách nhánh feature)
+
+2. three way merge
+--> khi merge thay đổi từ 1 nhánh vào nhánh hiện tại nhưng lịch sử 2 nhánh đã có sự khác nhau (lúc đó sẽ tạo ra 1 commit merge)
