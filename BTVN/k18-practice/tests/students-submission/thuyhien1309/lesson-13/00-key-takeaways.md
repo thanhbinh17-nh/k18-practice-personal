@@ -63,7 +63,6 @@ Fixture là môi trường/tài nguyên được chuẩn bị sẵn cho test (pa
 ### 2.3. Ví dụ: không có fixture và có fixture
 
 ** Không có fixture: lặp setup ở mọi nơi**
-
 ```typescript
 test.describe('Dashboard', () => {
   let loginPage: LoginPage;
@@ -78,7 +77,6 @@ test.describe('Dashboard', () => {
 ```
 
 ** Có fixture: định nghĩa 1 lần, dùng mọi nơi**
-
 ```typescript
 // fixtures.ts
 import { test as base, Page } from '@playwright/test';
