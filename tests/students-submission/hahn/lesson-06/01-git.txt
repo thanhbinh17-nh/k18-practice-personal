@@ -1,0 +1,9 @@
+a. git clone <url>: clone 1 repo về local
+
+b. git branch <branch_name>: tạo 1 branch mới
+
+c. git checkout <branch_name>: check out sang nhánh khách
+
+d. git checkout -b <branch_name>: tạo nhánh mới và check out sang nhánh mới đó
+
+e. git pull origin master: lấy code về local từ nhánh master
