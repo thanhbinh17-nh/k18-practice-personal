@@ -1,0 +1,45 @@
+url: https://gist.github.com/minhphong306/0ead35520a45c5fa0e2874171717389c
+Gia su ban dang dung tai vitri cua //div[@id='child']
+a. Cac phan tu con - child
+=> phan tu nam ngay ben trong truc tiep duoi 1 cap cua phan tu hien tai
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required="">
+
+b. Cac phan tu cha - parent
+=> pha tu nam ngay phia tren ( truc tiep) chua phan tu hien tai. Moi nut chi co duy nhat 1 nut cha tru root
+=> <form id="registrationForm">
+
+c. Cac phan tu hau due descendant
+=> bao gom tat ca cac phan tu nam ben trong phan tu hien tai o moi cap duoi ( con chau chat)
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required="">
+
+d.Cac phan tu to tien - ancestor
+=> moi cap phia tren
+<form id="registrationForm">
+
+e. cac phan tu anh em - sibling
+=> cung phan tu cha vs phan tu hien tai
+=> cac div chua "gender, hobbies, register, id=parent"
+
+f. cac phan tu phia sau -following
+=>theo sau - những node phía bên tay phải của node hiện tại
+ (không lấy những node con của node hiện tại)
+=>-div chứa Gender và các thẻ con bên trong nó (label, input radio...)
+-div chứa Hobbies và các thẻ con bên trong nó (label, input checkbox...)
+-div chứa nút Register và thẻ button bên trong nó
+
+g. Cac phan tu phia truoc preceding
+=> phía trước - các node ở phóa tay trái của node hiện tại (trừ các node ancestor)
+=> div có id="parent" và các thẻ con bên trong
+
+h. cac phan tu anh em phia sau cung cap - following -sibling
+=> anh em phía sau
+=> div gender, div hobbies
+
+i. cac phan tu anh em phia truoc cung cap - preceding - sibling
+=>  anh em phía trước
+=>  <div class="form-group" id="parent">
+    <label for="username" id="preceding">Username:</label>
+    <input type="text" id="username" name="username" required="">
+  </div> 
