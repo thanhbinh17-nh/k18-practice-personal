@@ -1,0 +1,14 @@
+a. Giải thích câu lệnh git rebase main, git merge feature/A 
+
+- git rebase main: đây là câu lệnh để cập nhật commit graph của nhánh đang dùng sao cho lịch sử commit của nhánh này giống với nhánh main. 
+- git merge feature/A: Lệnh merge các commit của nhánh feature/A vào nhánh đang dùng 
+
+b. Giải thích các merge strategy: fast-forward merge, three ways merge. Khi nào thì các strategy này xảy ra.
+
+Fast-forward merge: 
+     - Khi merge không tạo ra commit merge
+     - Xảy ra khi không có sự thay đổi nào trên nhánh main kể từ lúc tạo nhánh feature
+
+Three-way merge: 
+     - Khi merge có tạo ra commit merge
+     - Xảy ra khi muốn merge branch feature vào nhánh main mà lịch sử của 2 nhánh đã có sự khác nhau
