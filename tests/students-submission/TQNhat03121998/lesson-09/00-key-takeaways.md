@@ -70,6 +70,6 @@ await page.getByTitle();
 
 await page.getByAltText()
 
-await page.getByTextId()
+await page.getByTestId()
 
 ```
