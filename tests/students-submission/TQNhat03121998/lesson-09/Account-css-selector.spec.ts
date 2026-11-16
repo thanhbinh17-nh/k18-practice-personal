@@ -153,6 +153,8 @@ test.describe('ACCOUNT-Account', async () => {
         await page.waitForTimeout(3000);
 
         //Delete the created account
+        if (await page.locator('[data-colname="Username"]').filter({hasText: `${personalUser}`}).nth(0).isVisible()) {
         await deleteUser(page, testRole);
+        }
     });
 });
