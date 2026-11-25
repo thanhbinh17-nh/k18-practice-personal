@@ -1,0 +1,23 @@
+1. Sử dụng xpath tuyệt đối, chọn phần tử sau:
+- Lấy input “Họ và tên”
+    /html/body/div[1]/div[1]/form[1]/input[1]
+- Lấy button “Đăng ký”
+    /html/body/div[1]/div[1]/form/button
+- Lấy hàng đầu tiên trong tbody
+     /html/body/div[2]/table/tbody/tr[1]
+
+2. Sử dụng xpath tương đối, chọn phần tử sau:
+- Lấy input có placeholder=”Số điện thoại”
+    //input[@placeholder='Số điện thoại']
+- Lấy email của “Trần Thị Bình” (hàng 2, cột 2)
+    //table[@id='resultTable']/tbody/tr[2]
+    OR 
+    //td[contains(text(), 'binh.tran@email.com')];
+    OR
+    //td[text() = 'binh.tran@email.com']
+- Lấy số điện thoại của “Lê Hoàng Cường” (hàng 3, cột 3)
+    //td[text()='0923456789']
+- Lấy button có class=”btn-register”
+    //button[@class= 'btn-register']
+- Lấy table có id=”resultTable”
+    //table[@id = '”resultTable”']

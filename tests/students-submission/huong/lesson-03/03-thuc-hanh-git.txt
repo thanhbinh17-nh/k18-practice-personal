@@ -1,0 +1,34 @@
+a. Taọ ra folder demo
+chạy lệnh `git init`
+- Local: folder demo
+- Working directory: folder demo
+- Staging:
+- repository:
+
+b. Tạo file: file1.txt, file2.txt, oops/file3.txt
+- Local: file1.txt, file2.txt, oops/file3.txt
+- Working directory:  file1.txt, file2.txt, oops/file3.txt
+- Staging:
+- repository:
+
+c. Tạo thêm file: `.gitignore, thêm vào 2 dòng:
+    i. file1.txt
+    ii. oops/
+- Local: file1.txt, file2.txt, oops/file3.txt
+- Working directory: file2.txt
+- Staging:
+- repository:
+
+d. chạy lệnh `git add .`
+- Local: file1.txt, file2.txt, oops/file3.txt
+- Working directory: file2.txt
+- Staging: file2.txt
+- repository:
+
+e. chạy lệnh `git commit -m"init project"
+- Local: file1.txt, file2.txt, oops/file3.txt
+- Working directory: file2.txt
+- Staging: file2.txt
+- repository: file2.txt
+    commit hash <1>
+    message: init projec

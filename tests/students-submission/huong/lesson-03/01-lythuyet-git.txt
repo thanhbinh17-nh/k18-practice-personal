@@ -1,0 +1,15 @@
+Giải thích câu lệnh:
+1. `git commit --amend`
+    - thay đổi commit gần nhất: thay đổi message của commit, thêm/bớt file
+
+2. `git commit --amend -m"<message cần chỉnh sửa>"`
+    - chỉnh sửa commit message của commit gần 
+    
+3. `git restore --stage <file>
+    - undo 1 file từ staging area về lại working directory area
+    trước đó đã add <file> này vào staging area, bây giờ muốn restore lại file này để nó không còn nằm ở staging area 
+
+4. `git reset HEAD~1`
+    - un-commit: undo 1 file từ repository về lại working directory area (unstage luôn)
+
+

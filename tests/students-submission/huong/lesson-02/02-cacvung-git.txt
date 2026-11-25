@@ -1,0 +1,15 @@
+a:
+tạo file1 
+tạo file2
+tạo file3
+
+b: git init -> state: working direction
+
+c: git commit -m"init project" -> state: nothing
+
+d: git add file1 -> state: staging (only file1)
+
+e. git commit -m"add file1" -> State: Repository
+
+f. git commit -m"add file" -> state: nothing
+
