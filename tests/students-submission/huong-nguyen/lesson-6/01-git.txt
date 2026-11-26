@@ -1,0 +1,17 @@
+explain:
+a. git clone <url>
+    Chone the repo from <url> to my local computer.
+
+b. git branch <branch_name>
+    List all branches and highlight the current branch in green with * sign 
+    
+c. git checkout <branch_name>
+    switch to branch <branch_name>
+
+d. git checkout -b <branch_name>
+   create new branch <branch_name> and switch to new one 
+   
+e. git pull origin master
+    fetch the latest data from branch "master" on remote repo: origin 
+    and merge into my current local branch
+
